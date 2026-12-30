@@ -224,7 +224,7 @@ const enteredString = prompt('Введите текст:');
 function palindromCheck (enteredString) {
     for (let i = 0; i < enteredString.length / 2; i++) {
         const rightPart = enteredString.length - 1 -i;
-        if (enteredString[i] !== enteredString[rightPart]) {
+        if (enteredString.toLowerCase()[i] !== enteredString.toLowerCase()[rightPart]) {
             return 'Слово не явялется палиндромом';
         }    
     }
@@ -386,9 +386,9 @@ alert (\`Сумма первых чисел F\${n} = \${fibonacci(n)}\`);`,
                 if (n < 0) return 'Позиция числа не может быть отрицательной';
                 if (n === 0) return 0;
 
-                let previousNumber = 0;
-                let currentNumber = 1;
-                let previousSum = 1;
+                let previousNumber = 1;
+                let currentNumber = 0;
+                let previousSum = 0;
 
                 for (let i = 2; i <= n; i++) {
                     const nextNumber = previousNumber + currentNumber;
