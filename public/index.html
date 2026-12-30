@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тестовые задания Frontend 2.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="grid-layout">
+    <!-- меню заданий -->
+    <aside class="col-left">
+      <h3 class="col-title">Задания</h3>
+      <ul id="task-menu"></ul>
+      
+      <hr class="divider">
+      <button id="open-list-btn" class="btn-secondary">Задание 14: List.html</button>
+      <button id="open-jquery-btn" class="btn-secondary">Задания jQuery: jQuery.HTML</button>
+    </aside>
+
+    <!-- карточка вопроса -->
+    <section class="col-center">
+      <div id="task-card" class="card hidden">
+        <h2 id="card-title"></h2>
+        <div id="card-full-text" class="task-text"></div>
+        <button id="solve-btn" class="btn-primary">Решение</button>
+      </div>
+
+      <p id="placeholder-text" class="placeholder">← Выберите задание слева</p>
+    </section>
+
+    <!-- окно ответа -->
+    <section class="col-right">
+      <!-- Блок решения -->
+      <div id="solution-box" class="card">
+        <h3 class="col-title">Окно решения</h3>
+        <div id="answer-output" class="answer-text">Здесь появится ответ после нажатия на кнопку «Решение»</div> 
+        <pre id="code-output" class="code-block hidden"><code></code></pre>
+        <div id="console-output" class="console-block hidden"></div>
+      </div>
+
+      <!-- List.html -->
+      <iframe id="list-frame" src="List.html" class="hidden"></iframe>
+
+      <!-- jQuery.html -->
+      <iframe id="jquery-frame" src="JQuery.html" class="hidden"></iframe>
+    </section>
+  </main>
+
+  <script src="exercises_test.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

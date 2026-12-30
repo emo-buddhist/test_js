@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Список</title>
+</head>
+<body>
+  <ul id="list">
+    <li id="firstListItem">
+      1
+    </li>
+    <li id="secondListItem">
+      5
+    </li>
+    <li id="thirdListItem">
+      17
+    </li>
+    <li id="fourthListItem">
+      94
+    </li>
+  </ul>
+  <button type="button">Увеличить числа</button>
+  <script>
+  //14. Даны теги li с числами и кнопка. Напишите функцию, чтобы при нажатии на кнопку все числа в тегах li увеличивались на единицу.
+  const items = document.querySelectorAll('#list li');
+  const updateButton = document.querySelector('button');
+
+  function updateNumber() {
+    items.forEach((li) => {
+      const listNumber = Number(li.textContent);
+      li.textContent = listNumber + 1;
+    });
+  }
+
+  updateButton.addEventListener('click', updateNumber);
+  </script>
+</body>
+</html>

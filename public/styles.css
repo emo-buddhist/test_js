@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 1fr;
+  min-height: 100vh;
+}
+
+/* 1. Левая колонка */
+.col-left {
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.col-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: #111827;
+}
+
+#task-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  padding: 10px 14px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #eef2ff;
+}
+
+.menu-item.active {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* 2. Центральная колонка */
+.col-center {
+  padding: 30px;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* 3. Правая колонка */
+.col-right {
+  padding: 30px;
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Карточки и блоки */
+.card {
+  background: #ffffff;
+  width: 100%;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.task-text, .answer-text {
+  line-height: 1.5;
+  white-space: pre-line;
+  margin-bottom: 20px;
+}
+
+.code-block {
+  background: #1e293b;
+  color: #f8fafc;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.console-block {
+  margin-top: 16px;
+  padding: 12px 15px;
+  background: #ecfdf5;
+  border-left: 4px solid #10b981;
+  color: #065f46;
+  border-radius: 4px;
+  font-weight: 500;
+  white-space: pre-line;
+}
+
+#jquery-frame,
+#list-frame {
+  width: 100%;
+  flex: 1;
+  min-height: 600px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+/* Кнопки и служебные классы */
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn-primary:hover {
+  background: #4338ca;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #e5e7eb;
+  margin: 20px 0;
+}
+
+.placeholder {
+  color: #6b7280;
+  margin-top: 100px;
+}
+
+.hidden {
+  display: none !important;
+}
